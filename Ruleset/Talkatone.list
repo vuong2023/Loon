@@ -1,19 +1,17 @@
-# 规则名称: Talkatone
-# 规则统计: 16
 
-DOMAIN-SUFFIX,agkn.com
-DOMAIN-SUFFIX,cohere.com
-DOMAIN-SUFFIX,crashlytics.com
-DOMAIN-SUFFIX,inmobi.com
-DOMAIN-SUFFIX,inner-active.mobi
-DOMAIN-SUFFIX,kochava.com
-DOMAIN-SUFFIX,mobilefuse.com
-DOMAIN-SUFFIX,talkatone.com
-DOMAIN-SUFFIX,tenor.com
-DOMAIN-SUFFIX,tktn.at
-DOMAIN-SUFFIX,tktn.be
-IP-CIDR,205.164.56.0/24,no-resolve
-IP-CIDR,216.172.154.0/24,no-resolve
-IP-CIDR,50.117.27.0/24,no-resolve
-IP-CIDR,63.251.124.0/24,no-resolve
-IP-CIDR,69.46.75.0/24,no-resolve
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200163-BUR 1798473141 478098519</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
